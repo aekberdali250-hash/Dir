@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c32"><meta name="description" content="BOR SHOP - سوق يربط البائعين بالمشترين">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css">
+<title>BOR SHOP | تسوق بثقة</title>
+</head><body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">B</span><span>BOR <b>SHOP</b><small>تسوق بثقة</small></span></a>
+<nav class="top-actions"><select id="language"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select><button id="accountBtn" class="ghost">حسابي</button><button id="cartBtn" class="cart">السلة <span id="cartCount">0</span></button><a class="ghost" href="/admin">الإدارة</a></nav></header>
+<section class="hero"><div><span class="eyebrow">اختياراتك اليومية في مكان واحد</span><h1>اكتشف منتجاتك المفضلة</h1><p>تسوق بسهولة، اطلب بأمان، وتواصل مع البائع من خلال BOR SHOP.</p><a href="#catalog" class="primary-link">تسوق الآن</a></div><div class="hero-art"><div class="hero-circle">BOR<br>SHOP</div><span class="floating-tag">✦ سوق يجمع الجميع</span></div></section>
+<main id="catalog" class="container"><div class="section-head"><div><span class="eyebrow">تشكيلة المتجر</span><h2>المنتجات</h2></div><input id="search" type="search" placeholder="ابحث عن منتج..."></div><div id="categories" class="chips"></div><div id="products" class="products-grid"><div class="loading">جارٍ تحميل المنتجات...</div></div></main>
+<section class="seller-banner container"><div><span class="eyebrow">هل لديك منتجات؟</span><h2>اعرض منتجاتك في BOR SHOP</h2><p>أنشئ حساب بائع وأرسل منتجاتك للمراجعة. لن تظهر في المتجر إلا بعد موافقة الإدارة.</p></div><button id="sellerJoin" class="primary-link">ابدأ كبائع</button></section>
+<section class="benefits container"><div>🚚 <b>توصيل حسب المنطقة</b><small>يتفق البائع والمشتري على تفاصيل التسليم</small></div><div>🔒 <b>طلب منظم</b><small>بيانات الطلب محفوظة في حسابك</small></div><div>🤝 <b>وساطة واتصال</b><small>نربط المشتري بالبائع دون أن نكون البائع</small></div></section>
+<footer><div class="brand"><span class="brand-mark">B</span><span>BOR <b>SHOP</b><small>GLOBAL ONLINE MARKETPLACE</small></span></div><p>© <span id="year"></span> BOR SHOP. جميع الحقوق محفوظة.</p><div class="footer-links"><a href="/about.html">من نحن</a><a href="/privacy.html">الخصوصية</a><a href="/terms.html">الشروط</a><a href="/contact.html">اتصل بنا</a><a href="#" id="offersLink">العروض والمكافآت</a></div></footer>
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div><div id="toast" class="toast"></div>
+<script src="/app.js"></script></body></html>

@@ -1,0 +1,9 @@
+{
+  "name": "BOR SHOP",
+  "short_name": "BOR SHOP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f5",
+  "theme_color": "#123c32",
+  "icons": []
+}
